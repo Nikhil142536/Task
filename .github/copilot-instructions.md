@@ -1,4 +1,3 @@
 <!-- SPECKIT START -->
-For additional context about technologies to be used, project structure,
-shell commands, and other important information, read the current plan
+Plan reference: `specs/001-email-otp-signup/plan.md`
 <!-- SPECKIT END -->

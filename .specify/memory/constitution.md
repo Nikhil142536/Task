@@ -1,50 +1,73 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+Version change: template placeholders → 1.0.0
+Modified principles:
+- [PRINCIPLE_1_NAME] → Simplicity First
+- [PRINCIPLE_2_NAME] → User-Centric Design
+- [PRINCIPLE_3_NAME] → Specification-Driven Development
+- [PRINCIPLE_4_NAME] → Clear Separation of Concerns
+- [PRINCIPLE_5_NAME] → Predictable Behavior
+Added sections:
+- Quality Constraints
+- Development Workflow
+Templates checked:
+- .specify/templates/plan-template.md ✅
+- .specify/templates/spec-template.md ✅
+- .specify/templates/tasks-template.md ✅
+Follow-up TODOs: none
+-->
+
+# Practice Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Simplicity First
+Every feature, interaction, and implementation MUST be as simple as possible and no simpler.
+- Requirements MUST be narrowed until every element has a clear, user-facing purpose.
+- Code SHOULD avoid unnecessary libraries, abstractions, or patterns that do not directly support the feature.
+- Design decisions MUST favor clarity, readability, and maintainability over cleverness.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### User-Centric Design
+The product experience MUST be intuitive and require the fewest possible steps.
+- Labels, messages, and feedback MUST be clear and unambiguous.
+- Success and failure states MUST be visible and communicated immediately.
+- User decisions MUST drive the interface, not internal implementation preferences.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Specification-Driven Development
+Work MUST begin with written specifications and acceptance criteria.
+- Every feature change MUST have an explicit requirement before coding starts.
+- Specifications are the single source of truth for scope, behavior, and validation.
+- Implementation MUST be guided by the spec, not by undocumented assumptions.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Clear Separation of Concerns
+UI, styling, and behavior MUST remain separate and independently testable.
+- HTML/CSS MUST define structure and presentation; JavaScript MUST define behavior.
+- Each component or module MUST own only one responsibility.
+- Changes to one concern MUST have minimal impact on the others.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Predictable Behavior
+The same input MUST always produce the same output.
+- Validation and error handling MUST be explicit and deterministic.
+- No hidden state, implicit defaults, or non-obvious side effects are allowed.
+- Results MUST be reproducible across equivalent environments.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Quality Constraints
+- Every feature MUST include measurable acceptance criteria before implementation.
+- Performance and accessibility MUST be sufficient for the intended user journey, not over-optimized.
+- Documentation MUST clearly explain behavior and how to verify it.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+- Work MUST start with a written spec and end with review against this constitution.
+- Every change MUST reference the relevant principle(s) in its acceptance criteria.
+- Reviews MUST verify that implementation is minimal, user-centered, and deterministic.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution is the authoritative guide for design, implementation, and review.
+- Amendments require a documented rationale and a follow-up review of affected work.
+- New principles or workflow sections MUST trigger a MINOR version bump.
+- Clarifications and wording improvements MUST trigger a PATCH version bump.
+- Principle redefinitions or removals MUST trigger a MAJOR version bump.
+- Every feature and workflow change MUST cite the applicable constitution version.
+- Compliance reviews MUST confirm that each feature maps to at least one principle.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-05-05 | **Last Amended**: 2026-05-05
